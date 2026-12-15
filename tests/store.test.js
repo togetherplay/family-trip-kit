@@ -28,6 +28,18 @@ test('createTrip trims fields and parses comma-separated travelers', () => {
   assert.deepEqual(trip.itinerary, []);
 });
 
+test('createTrip leaves traveler count unspecified when none are entered', () => {
+  const trip = createTrip({ name: '城市小旅行' });
+  assert.deepEqual(trip.travelers, []);
+});
+
+test('demo trip uses generic sample data without a fixed traveler count', () => {
+  const trip = createDemoTrip();
+  assert.deepEqual(trip.travelers, []);
+  assert.equal(trip.name, '範例｜週末小旅行');
+  assert.ok(trip.itinerary.every((item) => !item.title.includes('親子')));
+});
+
 test('normalizeTrip rejects non-objects and cleans unsupported values', () => {
   assert.equal(normalizeTrip(null), null);
   const trip = normalizeTrip({
