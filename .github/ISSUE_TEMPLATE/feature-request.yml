@@ -1,0 +1,18 @@
+name: 功能建議
+description: 提出新功能或改善想法
+title: "[建議] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 你想解決什麼需求？
+      description: 請分享使用情境，不要包含真實個人資料。
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你希望它如何運作？
+    validations:
+      required: false

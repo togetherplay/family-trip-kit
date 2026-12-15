@@ -1,0 +1,26 @@
+name: 錯誤回報
+description: 回報「旅伴」的錯誤
+title: "[錯誤] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "請勿放入真實個資、行程文件或預訂編號。"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 發生了什麼？
+      description: 請描述你做了哪些操作，以及預期和實際結果。
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: 瀏覽器與裝置
+      placeholder: 例如：Safari／iPhone
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重現步驟
+    validations:
+      required: false
