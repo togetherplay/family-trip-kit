@@ -1,0 +1,14 @@
+{
+  "name": "taban-family-trip-planner",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "繁體中文親子旅行行程與打包清單 PWA",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

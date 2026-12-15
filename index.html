@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f8f2" />
+    <meta name="description" content="為全家一起規劃旅程、整理每日行程與打包清單。離線可用，資料留在自己的裝置。" />
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>旅伴｜親子旅行計畫</title>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="旅伴首頁">
+          <img src="./assets/icon.svg" alt="" width="42" height="42" />
+          <span><strong>旅伴</strong><small>親子旅行計畫</small></span>
+        </a>
+        <div class="topbar-actions">
+          <label class="trip-picker-label" for="trip-picker">目前旅程</label>
+          <select id="trip-picker" aria-label="切換旅程"></select>
+          <button class="button button-quiet" data-action="export" type="button" title="匯出備份">匯出</button>
+          <button class="button button-quiet import-button" data-action="import" type="button" title="匯入備份">匯入</button>
+          <input id="import-file" type="file" accept="application/json,.json" hidden />
+          <button class="button button-primary" data-action="add-trip" type="button"><span aria-hidden="true">＋</span> 新增旅程</button>
+        </div>
+      </header>
+
+      <main id="app" class="main-content" tabindex="-1" aria-live="polite"></main>
+      <footer class="site-footer">
+        <span>你的旅程資料只保存在這個瀏覽器</span>
+        <span class="footer-separator" aria-hidden="true">·</span>
+        <span>離線也能使用</span>
+      </footer>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

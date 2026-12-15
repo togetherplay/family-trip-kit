@@ -1,0 +1,10 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local browser and test outputs
+*.log
+coverage/
+playwright-report/

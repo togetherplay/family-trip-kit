@@ -1,0 +1,14 @@
+{
+  "name": "旅伴｜親子旅行計畫",
+  "short_name": "旅伴",
+  "description": "一起安排親子旅行行程與打包清單",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f2",
+  "theme_color": "#f5f8f2",
+  "icons": [
+    { "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
